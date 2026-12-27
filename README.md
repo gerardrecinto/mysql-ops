@@ -2,7 +2,7 @@
 
 MySQL 8.4 replication, Group Replication and query tuning, run against the real engine in Docker, plus a small replica-health service deployed to Kubernetes.
 
-Site: https://gerardrecinto.github.io/mysql-ops-lab/
+Site: https://gerardrecinto.github.io/mysql-ops/
 
 ## What the tests prove
 
